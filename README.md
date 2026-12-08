@@ -18,13 +18,6 @@
  
 Graduando em <b>Licenciatura em Computação</b> pela <b>Universidade de Pernambuco (UPE)</b>, com experiência em pesquisa, extensão universitária, desenvolvimento de software e formação docente. Participo de projetos nas áreas de <b>Inteligência Artificial</b>, <b>Ciência de Dados</b>, <b>Tecnologias Educacionais</b> e <b>Computação na Educação</b>, desenvolvendo soluções tecnológicas e contribuindo para iniciativas de ensino e inovação.
  
-- 🎓 <b>Licenciatura em Computação</b> — UPE, Campus Garanhuns · 2024 – 2027 (previsão)
-- 🤖 Construindo agentes de IA com <b>Google ADK</b>, <b>RAG</b> e <b>FastAPI</b>
-- 📊 Estudando <b>Machine Learning</b> e <b>NLP</b> em português (scikit-learn, XGBoost, NLTK)
-- 🍎 Bolsista <b>PIBID</b>: produzo aulas e materiais de <b>Java</b> para o ensino de programação
-- 🤟 Desenvolvendo um jogo da memória em <b>Libras</b> para o ensino inclusivo de conceitos de computação
-- 🧩 Evoluindo o <b>SGBA</b> (bolsas e auxílios da UPE) com back-end em <b>Spring Boot</b> e front-end em <b>React + TypeScript</b>
-- 📫 Contato: <b>davijcarvalho07@gmail.com</b>
 ---
  
 <h3>🌐 Conecte-se comigo</h3>

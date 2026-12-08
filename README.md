@@ -103,32 +103,12 @@ Graduando em <b>Licenciatura em Computação</b> pela <b>Universidade de Pernamb
 </details>
 ---
  
-<h3>🤝 Contribuições e colaborações</h3>
- 
-Além dos meus repositórios, trabalho em parceria no perfil <a href="https://github.com/Mur1love">@Mur1love</a>:
- 
-- 🤟 <a href="https://github.com/Mur1love/jogo-memoria-libras">jogo-memoria-libras</a> — colaborador com acesso de escrita; roadmap de temas, desafio de tempo, vídeo ampliado e modos Duelo/Equipes
-- 🧩 <a href="https://github.com/Mur1love/SGBA-Frontend">SGBA-Frontend</a> — front-end do SGBA, em par com o <a href="https://github.com/DaviidCarvallho/Sistema-de-Gerenciamento-de-Cadastro-de-Bolsas-e-Auxlios-da-UPE">back-end</a>
-- 🤖 <a href="https://github.com/Mur1love/Projeto-IA-Replica-RatingPrediction">Projeto-IA-Replica-RatingPrediction</a> — réplica de artigo de ML
-- 🚗 <a href="https://github.com/Mur1love/locarros-backend">locarros-backend</a> e 📚 <a href="https://github.com/Mur1love/SistemaBibliotecaPython">SistemaBibliotecaPython</a>
----
- 
 <h3>📊 Estatísticas no GitHub</h3>
  
 <p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=DaviidCarvallho&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&locale=pt-br" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=DaviidCarvallho&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&locale=pt-br" />
-</p>
-<p align="center">
   <img src="https://streak-stats.demolab.com?user=DaviidCarvallho&theme=tokyonight&hide_border=true&locale=pt_BR" />
-</p>
-<h3>📅 Atividade</h3>
- 
-<p align="center">
-  <img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=DaviidCarvallho&theme=tokyo-night&hide_border=true&area=true" />
 </p>
 <!-- Rodapé animado -->
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:58a6ff,50:1f6feb,100:0d1117&height=110&section=footer" />
 </p>
- 

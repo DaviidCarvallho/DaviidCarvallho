@@ -22,6 +22,8 @@ Graduando em <b>Licenciatura em Computação</b> pela <b>Universidade de Pernamb
 - 🤖 Construindo agentes de IA com <b>Google ADK</b>, <b>RAG</b> e <b>FastAPI</b>
 - 📊 Estudando <b>Machine Learning</b> e <b>NLP</b> em português (scikit-learn, XGBoost, NLTK)
 - 🍎 Bolsista <b>PIBID</b>: produzo aulas e materiais de <b>Java</b> para o ensino de programação
+- 🤟 Desenvolvendo um jogo da memória em <b>Libras</b> para o ensino inclusivo de conceitos de computação
+- 🧩 Evoluindo o <b>SGBA</b> (bolsas e auxílios da UPE) com back-end em <b>Spring Boot</b> e front-end em <b>React + TypeScript</b>
 - 📫 Contato: <b>davijcarvalho07@gmail.com</b>
 ---
  
@@ -82,6 +84,7 @@ Graduando em <b>Licenciatura em Computação</b> pela <b>Universidade de Pernamb
   <tr><th>Projeto</th><th>Descrição</th><th>Stack</th></tr>
   <tr><td><a href="https://github.com/DaviidCarvallho/CalcVisual3D">CalcVisual 3D</a></td><td>Visualizador interativo de funções, integrais e sólidos de revolução</td><td>React · TypeScript · Three.js · Tailwind</td></tr>
   <tr><td><a href="https://github.com/DaviidCarvallho/aulas_de_Java_PIBID">Aulas de Java — PIBID</a></td><td>Aulas, exemplos e atividades de programação em Java</td><td>Java</td></tr>
+  <tr><td><a href="https://github.com/Mur1love/jogo-memoria-libras">Dicionário Vivo — Jogo da Memória em Libras</a></td><td>Jogo da memória acessível para ensinar conceitos de computação em Libras no Ensino Médio · <a href="https://mur1love.github.io/jogo-memoria-libras/">demo online</a></td><td>HTML · CSS · JavaScript</td></tr>
   <tr><td><a href="https://github.com/DaviidCarvallho/MinhaBiblioteca2D">MinhaBiblioteca2D</a></td><td>Biblioteca gráfica 2D feita do zero para estudar Computação Gráfica</td><td>Python · SDL2</td></tr>
 </table>
 </details>
@@ -91,12 +94,23 @@ Graduando em <b>Licenciatura em Computação</b> pela <b>Universidade de Pernamb
 <table>
   <tr><th>Projeto</th><th>Descrição</th><th>Stack</th></tr>
   <tr><td><a href="https://github.com/DaviidCarvallho/Sistema-de-Gerenciamento-de-Cadastro-de-Bolsas-e-Auxlios-da-UPE">SGBA — Bolsas e Auxílios da UPE</a></td><td>Sistema para inscrições e gestão de editais de bolsas e auxílios</td><td>Java · Spring Boot · JPA</td></tr>
+  <tr><td><a href="https://github.com/Mur1love/SGBA-Frontend">SGBA — Frontend</a></td><td>Interface web do sistema de bolsas e auxílios da UPE</td><td>React · TypeScript · Vite · Tailwind</td></tr>
   <tr><td><a href="https://github.com/Mur1love/locarros-backend">Locarros Backend</a></td><td>API de locadora de veículos</td><td>Java · Spring Boot · MySQL</td></tr>
   <tr><td><a href="https://github.com/DaviidCarvallho/EventoHubUPE">EventoHub UPE</a></td><td>Página de eventos da UPE</td><td>HTML · CSS · JavaScript</td></tr>
   <tr><td><a href="https://github.com/Mur1love/SistemaBibliotecaPython">Sistema de Biblioteca</a></td><td>Gestão de livros, clientes e empréstimos</td><td>Python</td></tr>
   <tr><td><a href="https://github.com/DaviidCarvallho/Haskell">Haskell</a></td><td>Exercícios de programação funcional</td><td>Haskell</td></tr>
 </table>
 </details>
+---
+ 
+<h3>🤝 Contribuições e colaborações</h3>
+ 
+Além dos meus repositórios, trabalho em parceria no perfil <a href="https://github.com/Mur1love">@Mur1love</a>:
+ 
+- 🤟 <a href="https://github.com/Mur1love/jogo-memoria-libras">jogo-memoria-libras</a> — colaborador com acesso de escrita; roadmap de temas, desafio de tempo, vídeo ampliado e modos Duelo/Equipes
+- 🧩 <a href="https://github.com/Mur1love/SGBA-Frontend">SGBA-Frontend</a> — front-end do SGBA, em par com o <a href="https://github.com/DaviidCarvallho/Sistema-de-Gerenciamento-de-Cadastro-de-Bolsas-e-Auxlios-da-UPE">back-end</a>
+- 🤖 <a href="https://github.com/Mur1love/Projeto-IA-Replica-RatingPrediction">Projeto-IA-Replica-RatingPrediction</a> — réplica de artigo de ML
+- 🚗 <a href="https://github.com/Mur1love/locarros-backend">locarros-backend</a> e 📚 <a href="https://github.com/Mur1love/SistemaBibliotecaPython">SistemaBibliotecaPython</a>
 ---
  
 <h3>📊 Estatísticas no GitHub</h3>

@@ -49,7 +49,6 @@ Graduando em <b>Licenciatura em Computação</b> pela <b>Universidade de Pernamb
   <img src="https://img.shields.io/badge/XGBoost-EB5B25?style=flat-square" />
   <img src="https://img.shields.io/badge/NLTK-3776AB?style=flat-square" />
   <img src="https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white" />
-  <img src="https://img.shields.io/badge/Pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
 </p>
 <b>Front-end e ferramentas</b>
  
